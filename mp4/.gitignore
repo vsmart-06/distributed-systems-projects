@@ -1,0 +1,8 @@
+*.log
+dkvs-node
+mp4-cli
+rainstorm-*
+*.gob
+data/
+run_cmd
+__pycache__

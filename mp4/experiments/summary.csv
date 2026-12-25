@@ -1,0 +1,9 @@
+dataset,app,application,system,runs,mean_output_rows_per_sec,std_output_rows_per_sec,mean_seconds,std_seconds,output_rows
+GHCN,app1,"filter PRCP -> count by station (col 0)",RainStorm,3,1327.6,1.1,66.73,0.06,88586
+GHCN,app1,"filter PRCP -> count by station (col 0)",Spark,3,1282.6,32.4,69.10,1.76,88586
+GHCN,app2,"filter TMAX -> first 3 fields",RainStorm,3,511.1,0.2,66.77,0.02,34119
+GHCN,app2,"filter TMAX -> first 3 fields",Spark,3,499.2,4.1,68.35,0.58,34119
+JHU,app1,"filter Deaths -> count by country (col 6)",RainStorm,3,1497.2,1.6,66.71,0.07,99874
+JHU,app1,"filter Deaths -> count by country (col 6)",Spark,3,1463.9,4.0,68.23,0.19,99874
+JHU,app2,"filter US -> first 3 fields",RainStorm,3,1985.2,0.7,66.73,0.02,132463
+JHU,app2,"filter US -> first 3 fields",Spark,3,1942.7,13.1,68.19,0.46,132463

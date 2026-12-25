@@ -1,0 +1,26 @@
+finished_at,dataset,app,application,system,run,tasks_per_stage,input_rate,input_lines,expected_rows,output_rows,seconds,output_rows_per_sec,status
+18:57:11,GHCN,app1,filter PRCP -> count by station (col 0),RainStorm,1,3,3000,200000,88586,88586,66.68,1328.5,ok
+18:58:49,GHCN,app1,filter PRCP -> count by station (col 0),Spark,1,3,3000,200000,88586,88586,71.06,1246.6,ok
+19:00:51,GHCN,app1,filter PRCP -> count by station (col 0),RainStorm,2,3,3000,200000,88586,88586,66.79,1326.4,ok
+19:02:28,GHCN,app1,filter PRCP -> count by station (col 0),Spark,2,3,3000,200000,88586,88586,68.58,1291.8,ok
+19:04:28,GHCN,app1,filter PRCP -> count by station (col 0),RainStorm,3,3,3000,200000,88586,88586,66.71,1327.9,ok
+19:05:58,GHCN,app1,filter PRCP -> count by station (col 0),Spark,3,3,3000,200000,88586,88586,67.65,1309.5,ok
+19:07:56,GHCN,app2,filter TMAX -> first 3 fields,RainStorm,1,3,3000,200000,34119,34119,66.75,511.2,ok
+19:09:24,GHCN,app2,filter TMAX -> first 3 fields,Spark,1,3,3000,200000,34119,34119,68.05,501.3,ok
+19:11:21,GHCN,app2,filter TMAX -> first 3 fields,RainStorm,2,3,3000,200000,34119,34119,66.76,511.1,ok
+19:12:49,GHCN,app2,filter TMAX -> first 3 fields,Spark,2,3,3000,200000,34119,34119,69.02,494.4,ok
+19:14:49,GHCN,app2,filter TMAX -> first 3 fields,RainStorm,3,3,3000,200000,34119,34119,66.79,510.9,ok
+19:16:18,GHCN,app2,filter TMAX -> first 3 fields,Spark,3,3,3000,200000,34119,34119,67.99,501.8,ok
+19:18:14,JHU,app1,filter Deaths -> count by country (col 6),RainStorm,1,3,3000,200000,99874,99874,66.67,1498.1,ok
+19:19:46,JHU,app1,filter Deaths -> count by country (col 6),Spark,1,3,3000,200000,99874,99874,68.44,1459.3,ok
+19:21:56,JHU,app1,filter Deaths -> count by country (col 6),RainStorm,2,3,3000,200000,99874,39422,91.98,428.6,"failed: 2 false task failures, output lost (excluded)"
+19:23:23,JHU,app1,filter Deaths -> count by country (col 6),Spark,2,3,3000,200000,99874,99874,68.09,1466.9,ok
+19:25:22,JHU,app1,filter Deaths -> count by country (col 6),RainStorm,3,3,3000,200000,99874,99874,66.67,1498.1,ok
+19:26:52,JHU,app1,filter Deaths -> count by country (col 6),Spark,3,3,3000,200000,99874,99874,68.15,1465.4,ok
+19:28:47,JHU,app2,filter US -> first 3 fields,RainStorm,1,3,3000,200000,132463,132463,66.75,1984.4,ok
+19:30:18,JHU,app2,filter US -> first 3 fields,Spark,1,3,3000,200000,132463,132463,68.45,1935.1,ok
+19:32:10,JHU,app2,filter US -> first 3 fields,RainStorm,2,3,3000,200000,132463,132463,66.71,1985.8,ok
+19:33:38,JHU,app2,filter US -> first 3 fields,Spark,2,3,3000,200000,132463,132463,67.66,1957.8,ok
+19:35:33,JHU,app2,filter US -> first 3 fields,RainStorm,3,3,3000,200000,132463,132463,66.72,1985.4,ok
+19:37:05,JHU,app2,filter US -> first 3 fields,Spark,3,3,3000,200000,132463,132463,68.45,1935.1,ok
+19:39:15,JHU,app1,filter Deaths -> count by country (col 6),RainStorm,2 (rerun),3,3000,200000,99874,99874,66.79,1495.3,ok

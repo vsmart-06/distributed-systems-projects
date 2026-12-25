@@ -1,0 +1,3 @@
+- between tasks, data will be key\tvalue\n
+- operators print an empty line after each input's outputs
+- Spark 4.3.0 + HDFS 3.4.3 (replication 3), same operators and arguments as RainStorm

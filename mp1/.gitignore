@@ -1,0 +1,4 @@
+server.log
+machine.*.log
+grep_server
+grep_client
