@@ -1,6 +1,6 @@
+# distributed-systems-projects
+
 A collection of different distributed systems projects
-
-
 
 `mp1`: A distributed grep application that can gather data from different VMs
 
